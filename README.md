@@ -8,7 +8,7 @@ A real-time driver monitoring system built using Python and OpenCV to detect dri
 - Alert system for driver safety
 - Continuous video frame analysis
 
-## 🛠 Tech Stack
+## Tech Stack
 - Python
 - OpenCV
 - NumPy
@@ -25,5 +25,3 @@ A real-time driver monitoring system built using Python and OpenCV to detect dri
 - Add mobile integration
 - Enhance alert system
 
-##  Author
-Sahil Yadav
